@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Vinyl record with a red label">
+<rect width="480" height="300" fill="#e6e6ee"/>
+<circle cx="240" cy="150" r="135" fill="#15131c"/>
+<g fill="none" stroke="#3a3748" stroke-width="2"><circle cx="240" cy="150" r="115"/><circle cx="240" cy="150" r="95"/><circle cx="240" cy="150" r="75"/></g>
+<circle cx="240" cy="150" r="50" fill="#b3122b"/>
+<circle cx="240" cy="150" r="7" fill="#e6e6ee"/>
+<path d="M95 70a160 160 0 0 1 90-45" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+<text x="240" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">1958</text>
+<text x="240" y="185" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fff">2009</text>
+</svg>
